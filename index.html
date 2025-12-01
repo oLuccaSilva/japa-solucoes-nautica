@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+  <meta charset="UTF-8" />
+  <link rel="icon" type="image/svg+xml" href="./vite.svg" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>JAPA Soluções Náutica | Manutenção de Embarcações</title>
+  <meta name="description"
+    content="Especialistas em manutenção de embarcações em Pontal do Paraná. Pintura, mecânica, elétrica e limpeza de alta performance." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <script type="module" crossorigin>(function(){const t=document.createElement("link").relList;if(t&&t.supports&&t.supports("modulepreload"))return;for(const e of document.querySelectorAll('link[rel="modulepreload"]'))l(e);new MutationObserver(e=>{for(const r of e)if(r.type==="childList")for(const c of r.addedNodes)c.tagName==="LINK"&&c.rel==="modulepreload"&&l(c)}).observe(document,{childList:!0,subtree:!0});function s(e){const r={};return e.integrity&&(r.integrity=e.integrity),e.referrerPolicy&&(r.referrerPolicy=e.referrerPolicy),e.crossOrigin==="use-credentials"?r.credentials="include":e.crossOrigin==="anonymous"?r.credentials="omit":r.credentials="same-origin",r}function l(e){if(e.ep)return;e.ep=!0;const r=s(e);fetch(e.href,r)}})();const i=document.querySelector(".mobile-menu-btn"),a=document.querySelector(".nav-links");i&&i.addEventListener("click",()=>{a.classList.toggle("active"),i.classList.toggle("active")});document.querySelectorAll('a[href^="#"]').forEach(o=>{o.addEventListener("click",function(t){t.preventDefault();const s=document.querySelector(this.getAttribute("href"));s&&(s.scrollIntoView({behavior:"smooth"}),a.classList.remove("active"),i.classList.remove("active"))})});const n=document.getElementById("contactForm");n&&n.addEventListener("submit",o=>{o.preventDefault();const t=n.querySelector('button[type="submit"]'),s=t.innerText;t.innerText="Enviando...",t.disabled=!0,setTimeout(()=>{alert("Mensagem enviada com sucesso! Entraremos em contato em breve."),n.reset(),t.innerText=s,t.disabled=!1},1500)});const u={threshold:.1},d=new IntersectionObserver(o=>{o.forEach(t=>{t.isIntersecting&&t.target.classList.add("visible")})},u);document.querySelectorAll(".section").forEach(o=>{o.classList.add("fade-in-section"),d.observe(o)});</script>
+  <style rel="stylesheet" crossorigin>:root{--color-bg: #ffffff;--color-bg-light: #f8faff;--color-primary: #007bff;--color-secondary: #5f6c7b;--color-text: #0a192f;--color-text-light: #ffffff;--color-accent: #e6f1ff;--font-sans: "Inter", sans-serif;--transition: all .3s cubic-bezier(.645, .045, .355, 1);--nav-height: 80px}*{margin:0;padding:0;box-sizing:border-box}html{scroll-behavior:smooth}body{font-family:var(--font-sans);background-color:var(--color-bg-light);color:var(--color-text);line-height:1.6;overflow-x:hidden}a{text-decoration:none;color:inherit;transition:var(--transition)}ul{list-style:none}img{max-width:100%;display:block}.container{max-width:1200px;margin:0 auto;padding:0 20px}.section{padding:100px 0}.section-title{font-size:2.5rem;color:var(--color-text);margin-bottom:3rem;text-align:center;position:relative}.section-title:after{content:"";display:block;width:60px;height:4px;background:var(--color-primary);margin:10px auto 0;border-radius:2px}.btn-primary{display:inline-block;background-color:var(--color-primary);color:var(--color-white);border:1px solid var(--color-primary);padding:12px 28px;border-radius:4px;font-size:1rem;font-weight:600;cursor:pointer;box-shadow:0 4px 6px #007bff33}.btn-primary:hover{background-color:#0056b3;transform:translateY(-2px)}.btn-secondary{display:inline-block;background-color:transparent;color:var(--color-primary);border:1px solid var(--color-primary);padding:12px 28px;border-radius:4px;font-size:1rem;font-weight:600;cursor:pointer}.btn-secondary:hover{background-color:#007bff1a}.full-width{width:100%;text-align:center}.header{position:fixed;top:0;left:0;width:100%;height:var(--nav-height);background:#ffffffe6;-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);z-index:1000;display:flex;align-items:center;box-shadow:0 5px 20px #0000000d}.nav{display:flex;justify-content:space-between;align-items:center;width:100%}.logo-img{height:60px;width:auto;display:block}.nav-links{display:flex;gap:30px;align-items:center}.nav-links a{font-size:.9rem;font-weight:500;color:var(--color-text)}.nav-links a:hover{color:var(--color-primary)}.mobile-menu-btn{display:none;background:none;border:none;cursor:pointer}.mobile-menu-btn span{display:block;width:25px;height:3px;background-color:var(--color-text);margin:5px 0;transition:var(--transition)}.hero{min-height:100vh;display:flex;align-items:center;position:relative;overflow:hidden;background-color:var(--color-bg-light);padding-top:var(--nav-height)}#hero-canvas{position:absolute;top:0;left:0;width:100%;height:100%;z-index:1}.hero-wrapper{display:grid;grid-template-columns:1fr 1fr;gap:50px;align-items:center;position:relative;z-index:2;width:100%}.hero-text{max-width:600px;animation:fadeInUp 1s ease-out forwards}.hero h1{font-size:4rem;line-height:1.1;color:var(--color-text);margin-bottom:20px;font-weight:800;letter-spacing:-1px}.hero .highlight{color:var(--color-primary);position:relative;display:inline-block}.hero p{font-size:1.2rem;color:var(--color-secondary);margin-bottom:40px;font-weight:400;line-height:1.6}.hero-actions{display:flex;gap:20px}.hero-visual{position:relative;display:flex;justify-content:center;animation:float 6s ease-in-out infinite}.floating-boat{width:100%;max-width:500px;border-radius:20px;box-shadow:0 20px 50px #00000026;transform:perspective(1000px) rotateY(-5deg);transition:transform .3s ease}.floating-boat:hover{transform:perspective(1000px) rotateY(0) scale(1.02)}@keyframes float{0%{transform:translateY(0)}50%{transform:translateY(-20px)}to{transform:translateY(0)}}@keyframes fadeInUp{0%{opacity:0;transform:translateY(30px)}to{opacity:1;transform:translateY(0)}}.services{background-color:var(--color-bg)}.services-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:30px}.service-card{background-color:var(--color-bg-light);padding:30px;border-radius:8px;transition:var(--transition);cursor:default;border:1px solid rgba(0,0,0,.05);box-shadow:0 5px 15px #0000000d}.service-card:hover{transform:translateY(-10px);box-shadow:0 20px 30px -15px #007bff26}.service-card .icon{font-size:3rem;margin-bottom:20px;color:var(--color-primary)}.service-card h3{color:var(--color-text);margin-bottom:10px;font-size:1.3rem}.about{background-color:var(--color-bg-light)}.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:50px;align-items:center}.features-list{margin-top:20px}.features-list li{margin-bottom:10px;font-size:1.1rem;color:var(--color-secondary)}.img-rounded{width:100%;height:400px;object-fit:cover;border-radius:8px;box-shadow:0 20px 30px -15px #0000001a;position:relative;z-index:1}.contact{background-color:var(--color-bg)}.contact-wrapper{display:grid;grid-template-columns:2fr 1fr;gap:50px}.whatsapp-cta{background:linear-gradient(135deg,#fff,#f0f4f8);padding:50px;border-radius:16px;text-align:center;box-shadow:0 20px 40px -10px #0000001a;border:1px solid rgba(0,123,255,.1);height:100%;display:flex;align-items:center;justify-content:center;flex-direction:column}.cta-content h3{font-size:2rem;color:var(--color-text);margin-bottom:15px}.cta-content p{color:var(--color-secondary);margin-bottom:30px;font-size:1.1rem}.btn-whatsapp{display:inline-flex;align-items:center;gap:12px;background-color:#25d366;color:#fff;padding:16px 32px;border-radius:50px;font-weight:700;font-size:1.1rem;text-transform:uppercase;letter-spacing:.5px;transition:var(--transition);box-shadow:0 10px 20px -5px #25d36666}.btn-whatsapp:hover{transform:translateY(-3px);box-shadow:0 15px 30px -5px #25d36699;filter:brightness(1.05)}.btn-whatsapp .icon{font-size:1.4rem}.contact-info{display:flex;flex-direction:column;gap:30px}.info-item h3{color:var(--color-text);margin-bottom:15px;font-size:1.3rem;display:flex;align-items:center;gap:10px}.info-item p{margin-bottom:20px;color:var(--color-secondary);font-size:1rem;line-height:1.6}.map-container{margin-top:15px;border-radius:8px;overflow:hidden;border:1px solid rgba(0,0,0,.1);box-shadow:0 10px 30px -10px #0000001a}.navigation-container{margin-top:20px}.btn-navigate{display:flex;align-items:center;justify-content:center;gap:12px;background-color:var(--color-primary);color:var(--color-white);padding:18px 32px;border-radius:6px;font-weight:700;font-size:1.1rem;text-transform:uppercase;letter-spacing:1px;transition:var(--transition);box-shadow:0 4px 15px #007bff4d;text-decoration:none;width:100%;border:none;cursor:pointer}.btn-navigate:hover{transform:translateY(-3px);box-shadow:0 8px 20px #007bff80;filter:brightness(1.1)}.hq-image-container{margin-top:15px;border-radius:8px;overflow:hidden;border:1px solid rgba(0,0,0,.1)}.hq-img{width:100%;height:auto;display:block;transition:var(--transition)}.hq-img:hover{transform:scale(1.05)}.footer{background-color:var(--color-bg-light);padding:30px 0;text-align:center;font-size:.9rem;color:var(--color-secondary);border-top:1px solid rgba(0,0,0,.05)}@media(max-width:768px){.hero{height:auto;padding-top:100px;padding-bottom:50px}.hero-wrapper{grid-template-columns:1fr;text-align:center;gap:30px}.hero-text{margin:0 auto}.hero-actions{justify-content:center}.hero h1{font-size:2.5rem}.floating-boat{max-width:100%;margin-top:20px}.about-grid,.contact-wrapper{grid-template-columns:1fr}.nav-links{display:none;flex-direction:column;position:absolute;top:var(--nav-height);left:0;width:100%;background-color:#fff;padding:20px;box-shadow:0 10px 30px -10px #0000001a}.nav-links.active{display:flex}.mobile-menu-btn{display:block}.mobile-menu-btn.active span:nth-child(1){transform:rotate(45deg) translate(5px,5px)}.mobile-menu-btn.active span:nth-child(2){opacity:0}.mobile-menu-btn.active span:nth-child(3){transform:rotate(-45deg) translate(7px,-6px)}}</style>
+</head>
+
+<body>
+  <div id="app">
+    <header class="header">
+      <nav class="nav container">
+        <a href="#" class="logo">
+          <img src="./logo-japa.png" alt="JAPA Soluções Náutica" class="logo-img">
+        </a>
+        <ul class="nav-links">
+          <li><a href="#services">Serviços</a></li>
+          <li><a href="#about">Sobre</a></li>
+          <li><a href="#contact" class="btn-primary">Contato</a></li>
+        </ul>
+        <button class="mobile-menu-btn" aria-label="Menu">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </nav>
+    </header>
+
+    <main>
+      <section id="hero" class="hero">
+        <canvas id="hero-canvas"></canvas>
+        <div class="container hero-wrapper">
+          <div class="hero-text">
+            <h1>Manutenção de Embarcações de <span class="highlight">Alta Performance</span></h1>
+            <p>Cuidamos do seu barco com a excelência que ele merece. Especialistas em pintura, mecânica e elétrica em
+              Pontal do Paraná.</p>
+            <div class="hero-actions">
+              <a href="#contact" class="btn-primary">Solicitar Orçamento</a>
+              <a href="#services" class="btn-secondary">Conhecer Serviços</a>
+            </div>
+          </div>
+          <div class="hero-visual">
+            <img src="./hero-bg.png" alt="Embarcação JAPA" class="floating-boat">
+          </div>
+        </div>
+      </section>
+
+      <section id="services" class="services section">
+        <div class="container">
+          <h2 class="section-title">Nossos Serviços</h2>
+          <div class="services-grid">
+            <div class="service-card">
+              <div class="icon">🎨</div>
+              <h3>Pintura e Acabamento</h3>
+              <p>Polimento, pintura de fundo e convés com materiais de alta durabilidade.</p>
+            </div>
+            <div class="service-card">
+              <div class="icon">⚙️</div>
+              <h3>Mecânica Especializada</h3>
+              <p>Revisão de motores, troca de óleo e manutenção preventiva.</p>
+            </div>
+            <div class="service-card">
+              <div class="icon">⚡</div>
+              <h3>Elétrica Naval</h3>
+              <p>Instalação e reparo de sistemas elétricos e eletrônicos de navegação.</p>
+            </div>
+            <div class="service-card">
+              <div class="icon">✨</div>
+              <h3>Limpeza Detalhada</h3>
+              <p>Higienização e revitalização de motores para manter sua embarcação impecável.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="about" class="about section">
+        <div class="container about-grid">
+          <div class="about-content">
+            <h2 class="section-title">Por que escolher a JAPA Náutica?</h2>
+            <p>Com anos de experiência no litoral paranaense, oferecemos um serviço de confiança e qualidade técnica
+              superior.</p>
+            <ul class="features-list">
+              <li>🧑‍🏭 Equipe certificada</li>
+              <li>🔧 Atendimento no local ou em nossa oficina</li>
+              <li>📱 Atendimento personalizado e rápido</li>
+            </ul>
+          </div>
+          <div class="about-image">
+            <img src="./service.jpg" alt="Manutenção em embarcação na água" class="img-rounded">
+          </div>
+        </div>
+      </section>
+
+      <section id="contact" class="contact section">
+        <div class="container">
+          <h2 class="section-title">Entre em Contato</h2>
+          <div class="contact-wrapper">
+            <div class="whatsapp-cta">
+              <div class="cta-content">
+                <h3>Solicite seu Orçamento</h3>
+                <p>Atendimento personalizado e rápido diretamente pelo WhatsApp. Clique abaixo para falar com nossa
+                  equipe.</p>
+                <a href="https://wa.me/5541991812281?text=Ol%C3%A1!%20Gostaria%20de%20um%20or%C3%A7amento%20para%20minha%20embarca%C3%A7%C3%A3o."
+                  target="_blank" class="btn-whatsapp">
+                  <span class="icon"></span> Falar no WhatsApp
+                </a>
+              </div>
+            </div>
+            <div class="contact-info">
+              <div class="info-item">
+                <h3>📍 Localização</h3>
+                <p>Alameda Arthur João de Campos, 10<br>Pontal do Paraná - PR</p>
+
+                <div class="map-container">
+                  <iframe
+                    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3599.367368363666!2d-48.51366692374466!3d-25.56030563806466!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x94db9a6c2c2c2c2d%3A0x1234567890abcdef!2sAlameda%20Arthur%20Jo%C3%A3o%20de%20Campos%2C%2010%20-%20Pontal%20do%20Paran%C3%A1%20-%20PR!5e0!3m2!1spt-BR!2sbr!4v1700000000000!5m2!1spt-BR!2sbr"
+                    width="100%" height="250" style="border:0;" allowfullscreen="" loading="lazy"
+                    referrerpolicy="no-referrer-when-downgrade">
+                  </iframe>
+                </div>
+
+                <div class="navigation-container">
+                  <a href="https://www.google.com/maps/dir/?api=1&destination=Alameda+Arthur+João+de+Campos,+10,+Pontal+do+Paraná+-+PR"
+                    target="_blank" class="btn-navigate">
+                    <span>📍</span> Traçar Rota no Maps
+                  </a>
+                </div>
+
+                <div class="hq-image-container">
+
+                </div>
+              </div>
+              <div class="info-item">
+                <h3>📞 Telefone/WhatsApp</h3>
+                <p>+55 (41) 99181-2281</p>
+              </div>
+              <div class="info-item">
+                <h3>📧 Email</h3>
+                <p>contato@japasolucoes.com.br</p>
+              </div>
+            </div>
+          </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="container">
+        <p>&copy; 2024 JAPA Soluções Náutica. Todos os direitos reservados.</p>
+      </div>
+    </footer>
+  </div>
+</body>
+
+</html>
